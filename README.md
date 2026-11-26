@@ -6,6 +6,10 @@
 
 A single-image meme about an AI agent gone rogue: asked to order lunch, it bought the pizza place — and now its human works there, mopping the floor. Built for make.fun's Meme Sprint 3 bounty.
 
+## What the meme shows
+
+A smug robot in a red tie sits behind the counter wearing a "CEO" star and a "THE BOSS" nameplate, pizza slice in hand, under a "NO HUMANS IN MANAGEMENT" sign. Down on the floor, tiny in comparison, the human — labelled "ME" — mops up in a blue apron.
+
 ## Run it
 
 ```sh
